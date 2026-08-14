@@ -1,0 +1,16 @@
+{
+  "total_images": 133,
+  "number_of_classes": 4,
+  "class_counts": {
+    "气球": 38,
+    "塑料袋": 33,
+    "鸟巢": 32,
+    "其他异物": 30
+  },
+  "class_imbalance_ratio": 1.2667,
+  "unique_resolutions": 1,
+  "corrupted_images": 0,
+  "duplicate_groups": 0,
+  "yolo_label_files": 0,
+  "images_without_labels": 133
+}
