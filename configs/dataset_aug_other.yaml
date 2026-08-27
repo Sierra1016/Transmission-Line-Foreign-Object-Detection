@@ -1,0 +1,9 @@
+path: D:/Transmission-Line-Foreign-Object-Detection/data/processed/yolo_dataset_aug_other
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: bird_nest
+  1: balloon
+  2: plastic_bag
+  3: other_object

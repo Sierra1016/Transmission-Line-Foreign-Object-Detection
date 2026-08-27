@@ -1,0 +1,47 @@
+{
+  "iou_threshold": 0.5,
+  "images": 13,
+  "true_positive": 9,
+  "false_positive": 7,
+  "false_negative": 4,
+  "class_errors": 2,
+  "precision_at_conf_0_25": 0.5625,
+  "recall_at_conf_0_25": 0.6923076923076923,
+  "error_images": [
+    "bird_nest_001",
+    "other_object_001",
+    "other_object_004",
+    "other_object_021",
+    "plastic_bag_008"
+  ],
+  "per_class": {
+    "bird_nest": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0
+    },
+    "balloon": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.75,
+      "recall": 1.0
+    },
+    "plastic_bag": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.5,
+      "recall": 0.6666666666666666
+    },
+    "other_object": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  }
+}
