@@ -1,0 +1,12 @@
+{
+  "prefix": "balloon_",
+  "class_name": "balloon",
+  "class_id": 1,
+  "expected_images": 38,
+  "actual_images": 38,
+  "total_bounding_boxes": 38,
+  "missing_labels": [],
+  "invalid_files": [],
+  "multi_object_images": {},
+  "passed": true
+}

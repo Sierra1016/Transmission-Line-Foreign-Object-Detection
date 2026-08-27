@@ -1,0 +1,12 @@
+{
+  "prefix": "plastic_bag_",
+  "class_name": "plastic_bag",
+  "class_id": 2,
+  "expected_images": 33,
+  "actual_images": 33,
+  "total_bounding_boxes": 33,
+  "missing_labels": [],
+  "invalid_files": [],
+  "multi_object_images": {},
+  "passed": true
+}

@@ -67,3 +67,35 @@ Thumbs.db
 venv/
 .venv/
 env/
+# YOLO training visualizations not needed in repository
+results/week2/**/train_batch*.jpg
+results/week2/**/val_batch*.jpg
+results/week2/**/labels.jpg
+results/week2/**/BoxF1_curve.png
+results/week2/**/BoxP_curve.png
+results/week2/**/BoxR_curve.png
+
+results/week3/**/train_batch*.jpg
+results/week3/**/val_batch*.jpg
+results/week3/**/labels.jpg
+
+# Non-selected auxiliary evaluation outputs
+results/week3/final_test_coslr/
+results/week3/val_tta/
+
+# Extra curves/matrices from intermediate experiments
+results/week3/yolov8n_960/Box*.png
+results/week3/yolov8n_960/confusion_matrix*.png
+
+results/week3/yolov8s_640/Box*.png
+results/week3/yolov8s_640/confusion_matrix*.png
+
+results/week3/yolov8s_640_aug_other/Box*.png
+results/week3/yolov8s_640_aug_other/confusion_matrix*.png
+
+results/week3/yolov8s_640_aug_x1_coslr/Box*.png
+results/week3/yolov8s_640_aug_x1_coslr/confusion_matrix*.png
+
+# Extra curves from final model not selected for presentation
+results/week3/yolov8s_640_aug_other_x1/BoxP_curve.png
+results/week3/yolov8s_640_aug_other_x1/BoxR_curve.png

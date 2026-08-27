@@ -1,0 +1,12 @@
+{
+  "prefix": "bird_nest_",
+  "class_name": "bird_nest",
+  "class_id": 0,
+  "expected_images": 32,
+  "actual_images": 32,
+  "total_bounding_boxes": 32,
+  "missing_labels": [],
+  "invalid_files": [],
+  "multi_object_images": {},
+  "passed": true
+}

@@ -1,0 +1,50 @@
+{
+  "random_seed": 42,
+  "target_class": "other_object",
+  "target_class_id": 3,
+  "augmentations_per_image": 1,
+  "augmentation": {
+    "original_target_images": 21,
+    "generated_images": 21,
+    "failed_augmentations": 0,
+    "generated_files": [
+      "other_object_002_aug1.png",
+      "other_object_003_aug1.png",
+      "other_object_006_aug1.png",
+      "other_object_007_aug1.png",
+      "other_object_010_aug1.png",
+      "other_object_011_aug1.png",
+      "other_object_012_aug1.png",
+      "other_object_013_aug1.png",
+      "other_object_014_aug1.png",
+      "other_object_015_aug1.png",
+      "other_object_016_aug1.png",
+      "other_object_017_aug1.png",
+      "other_object_018_aug1.png",
+      "other_object_019_aug1.png",
+      "other_object_020_aug1.png",
+      "other_object_022_aug1.png",
+      "other_object_023_aug1.png",
+      "other_object_026_aug1.png",
+      "other_object_027_aug1.png",
+      "other_object_028_aug1.png",
+      "other_object_030_aug1.png"
+    ]
+  },
+  "splits": {
+    "train": {
+      "images": 114,
+      "labels": 114
+    },
+    "val": {
+      "images": 27,
+      "labels": 27
+    },
+    "test": {
+      "images": 13,
+      "labels": 13
+    }
+  },
+  "final_target_train_count": 42,
+  "dataset_yaml": "D:\\Transmission-Line-Foreign-Object-Detection\\configs\\dataset_aug_other_x1.yaml"
+}
